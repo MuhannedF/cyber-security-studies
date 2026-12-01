@@ -1,0 +1,16 @@
+# Never commit secrets or junk to a public portfolio.
+# Anything listed here is ignored by Git and stays only on your PC.
+
+# Secrets / credentials
+*.env
+.env
+*.key
+*.pem
+secrets.txt
+credentials.*
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
